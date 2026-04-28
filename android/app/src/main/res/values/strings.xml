@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">MR Отдел стандартов</string>
+    <string name="title_activity_main">MR Отдел стандартов</string>
+    <string name="package_name">ru.mr.construction</string>
+    <string name="custom_url_scheme">ru.mr.construction</string>
+</resources>
